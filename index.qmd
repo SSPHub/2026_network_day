@@ -62,58 +62,40 @@ from: markdown+emoji
 
 ## Atelier de partage: le *vibecoding* - benchmark sur les tools et opencode sur SSPCloud (Insee)
 
-## Atelier de partage: le *vibecoding* - échange
+## Atelier de partage: le *vibecoding* - échange {.smaller}
 
-**Introduction**
-
-- Quel est l'impact de l'intelligence artificielle générative? Est-ce une technologie destructrice d'emploi?
-
-- Les débuts de réponse à ces questions sont pour le moins contrastés.
-    - Est-ce le bon moment de se poser ces questions, étant donné que la technologie évolue si vite ?
-    - L'arrivée de l'IA aurait ralenti la croissance de l'emploi aux Etats-Unis ([Canaries in the Coal Mine? Six Facts about the Recent Employment Effects of AI](https://digitaleconomy.stanford.edu/publications/canaries-in-the-coal-mine/))
-    - L'impact serait différencié selon le niveau d'expertise : de très utile pour des sujets où l'on débute à peu de plus value sur les sujets d'expertise poussée.
-    - Pour les développeurs, l'impact sur la productivité serait [non significatif](https://mikelovesrobots.substack.com/p/wheres-the-shovelware-why-ai-coding) voire [négatif](https://arxiv.org/abs/2507.09089)
-
-**A l'Insee, utilisation de l'IA générative[^1] pour:**
-
-- traduction de code (SAS vers R notamment)
-- aide au code
-- assistant pour rédaction, génération résumé, mail, images
-
-[^1]: source: rapport de l'IG n°2025_15122_DG75-B001 sur l'IA
-
-
-## Cadre de l'atelier {.smaller}
-
-- **Objectif** : discuter, entre utilisateurs de l'IA, de son apport dans ce qu'on a vécu dans nos métiers respectifs, que ce soit lié au code ou plus général
+*Les questions sont indicatives : choisissez celles qui font débat dans votre groupe.*
 
 ::: {.columns}
 
 ::: {.column}
 
-- Concernant les **cas d'usage** :
-    - Pour quels cas d'usage est-ce que j'utilise l'IA ?
-    - Pour quels languages informatiques (yaml, Quarto, R, Python) ?
-    - Est-ce pour des choses que je maîtrise et que je n'ai pas envie de taper, ou pour des choses nouvelles ?
+- **Comment et quand vibecoder ?**
+    - Quels outils et harnais (opencode, Claude Code, autres) ? Sur lesquels s'appuyer ?
+    - Plan *vs* build : comment je cadre le travail avant de générer ? Quelles consignes de projet, quel découpage en tâches ?
+    - Quels garde-fous (git, permissions de l'agent, accès aux données et secrets) ?
 
-- Concernant les **outils** :
-    - Quels sont les modèles d'IA utilisés (ChatGPT, Mistral, Claude, Copilot) ? Un arbitrage suivant le type de tâches demandées ?
-    - Quels agents sont utiles dans mon travail ? Pour quelles tâches ?
-    - Comment utiliser l'IA : par le _vibe coding_ ? Avec des agents, ou _via_ un chat ?
+- **Contrôler le code**
+    - Comment m'assurer qu'un code fonctionne ? Les tests créés par le vibecoding sont-ils toujours bons ?
+    - « Ça tourne » n'est pas « c'est juste » : quel point de comparaison indépendant (ancienne chaîne, jeu de référence) ?
+    - Faut-il tout relire ? Quel sens a une PR - faut-il faire évoluer la PR ?
 :::
 
 ::: {.column}
 
+- **Reprendre la main**
+    - Un code vibecodé qui marchait plante, un humain d'astreinte est appelé : comment faire ? Qu'est-ce qui l'aiderait (documentation, tests, traces du plan ou des prompts) ?
+    - Comment garder la maintenabilité et le contrôle du code ?
 
-- Sur la **qualité de la production** :
-    - Est-ce que j'expertise ensuite la réponse apportée d'un point de vue technique ? Comment ?
-    - en tant que manager, est ce que je perçois un impact sur le temps de production ou sur le temps de relecture ? Quel impact global de l'IA ?
-
-- des conseils particuliers à partager ?
+- **Dépendance et organisation**
+    - Une dépendance à l'outil se crée-t-elle ? Est-ce grave ? Peut-on changer d'outil ou de modèle sans tout casser ?
+    - Quelle montée en compétences pour des juniors ?
+    - Quels échanges avec les développeurs, entre la production et le test ?
+    - Quand le vibecoding est-il légitime : prototype jetable, outil interne, production statistique ?
 
 - **Comment ?**
-    - par petit groupe de 5/6, des échanges de 25 minutes.
-    - 12h : restitution de 2 minutes par groupe
+    - par petits groupes de 5/6 : échanges de 30 minutes (14h35 - 15h05)
+    - 15h05 : restitution de 2 minutes par groupe : un constat, un conseil pratique à mener et un écueil à éviter
 :::
 
 :::
