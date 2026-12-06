@@ -64,10 +64,8 @@ from: markdown+emoji
 
 ## Atelier de partage: le *vibecoding* - échange {.smaller}
 
-*Les questions sont indicatives : choisissez celles qui font débat dans votre groupe.*
--  échanges de 30 minutes (14h35 - 15h05)
-- 15h05 : restitution de 3 minutes par groupe : un constat, un conseil pratique à mener et un écueil à éviter
-
+*Les questions sont indicatives : choisissez celles qui font débat dans votre groupe ou d'autres que vous amenez.*
+*Echanges de 30 minutes et restitution de 3 minutes par groupe : un constat, un conseil pratique à mener et un écueil à éviter.*
 
 ::: {.columns}
 
