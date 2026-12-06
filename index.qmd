@@ -1,10 +1,10 @@
 ---
 title: Journée du réseau du SSP Hub
-date: 2025-12-01
+date: 2026-12-07
 date-format: short
 slide-number: true
 footer: |
-  1^er^ décembre 2025 - Journée du SSPHub
+  7 décembre 2026 - Journée du SSPHub
 lang: fr-FR
 format:
   onyxia-revealjs:
@@ -21,32 +21,43 @@ from: markdown+emoji
 
 ## Agenda {.smaller}
 
-- **9h30-10h**: **Accueil**, café
-- **10h-11h30**: **Retours d’expérience**  ;
-    - Présentation de l'offre LLM du SSP Cloud, (Insee)
-    - Extraire et analyser les compétences numériques dans les offres d’emploi grâce au NLP (Dares & Insee)
-- **11h30-12h15**: **Atelier de partage** sur l'usage de l'IA pour les _data scientists_ et statisticiens
-- **12h15-14h**: **Pause déjeuner**, moment de convivialité
-- **14h-14h45**: Quelles évolutions récentes et à venir sur [data.gouv](https://www.data.gouv.fr/) (Dinum)
-- **14h45-16h15**: **Retours d’expérience** :
-    - Automatisation des [Infos rapides Justice](https://www.justice.gouv.fr/documentation/etudes-et-statistiques?categories%5B%5D=394&items_per_page=10) grâce au package R `chartegraphique.sser` (SSER - SSM Justice)
-    - Présentation du package torchTextClassifiers (Insee)
-- **16h15-16h45**: **Pause**, moment de convivialité
-- **16h45-17h30**: **_Keynote_** présentation du portail <https://data.ina.fr/> (INA)
+
+- **9h15-9h45**: **Accueil**, moment de convivialité autour d’un café.
+- **9h45-12h30**: **Retours d’expérience**
+    - 9h45 - 10h30 : Générer de la donnée synthétique textuelle pour la codification automatique ([repo {{< fa brands github >}}](https://github.com/mateomorin/Code2Text-presentation) et [site](https://mateomorin.github.io/Code2Text-presentation/)) - Insee (SSPLab) ;
+    - 10h30 - 11h15 : De l'idée au service public : plongée dans ["Qu'en dit la Cour?"](https://www.ccomptes.fr/fr/actualites/quen-dit-la-cour-une-nouvelle-porte-dentree-vers-nos-travaux) - Cour des comptes
+    - 11h15 - 11h45 : Pause
+    - 11h45 - 12h30 : L’IA, un bon correcteur de dictées ? ([repo {{< fa brands github >}}](https://github.com/InseeFrLab/evaluation_dictee)) - SSM Education nationale (DEPP) et Insee (SSPLab)
+- **12h30-14h**: **Pause déjeuner**
+- **14h - 15h30 : session sur le *vibecoding***
+    - 14h - 14h30 : benchmark sur les tools et opencode sur SSPCloud - Insee (SSPLab)
+    - 14h30 - 15h30 : atelier de partage
+- **15h30 - 16h15 : invités extérieurs** COMPARIA : une cartographie des conversation du comparateur - PEReN
+- **16h15 - 16h45 : Pause**
+- **16h45 - 17h30 : Retour d'expérience** : Le data engineer en conditions réelles : dompter un pipeline de production statistique - Insee (DERA)
 - **17h30-19h30**: **Pot**, moment de convivialité
 
-## Présentation de l'offre LLM du SSP Cloud (Insee)
+## Générer de la donnée synthétique textuelle pour la codification automatique (Insee)
 
-<iframe src="https://minio.lab.sspcloud.fr/ssphub/diffusion/website/2025-12-network/1_SSPCloud_LLM.pdf" width="100%" height="700px"></iframe>
-
-
-## Extraire et analyser les compétences numériques dans les offres d'emploi (DARES, Insee)
+<!-- 
+<iframe src="https://minio.lab.sspcloud.fr/ssphub/diffusion/website/2025-12-network/1_SSPCloud_LLM.pdf" width="100%" height="700px"></iframe> -->
 
 
-<iframe src="https://minio.lab.sspcloud.fr/ssphub/diffusion/website/2025-12-network/2_JOCAS_DARES.pdf" width="100%" height="500px"></iframe>
+## De l'idée au service public : plongée dans ["Qu'en dit la Cour?"](https://www.ccomptes.fr/fr/actualites/quen-dit-la-cour-une-nouvelle-porte-dentree-vers-nos-travaux) (Cour des comptes)
 
 
-## Atelier de partage: l'IA générative pour les data scientists
+<!-- <iframe src="https://minio.lab.sspcloud.fr/ssphub/diffusion/website/2025-12-network/2_JOCAS_DARES.pdf" width="100%" height="500px"></iframe> -->
+
+## L'IA, un bon correcteur de dictée ? (Insee et Depp)
+
+
+## Déjeuner - reprise à 14h30 {.center}
+![](dej.png){fig-align="center"}
+
+
+## Atelier de partage: le *vibecoding* - benchmark sur les tools et opencode sur SSPCloud (Insee)
+
+## Atelier de partage: le *vibecoding* - échange
 
 **Introduction**
 
@@ -103,34 +114,17 @@ from: markdown+emoji
 :::
 
 
-## Déjeuner - reprise à 14h {.center}
-![](dej.png){fig-align="center"}
+##  COMPARIA : une cartographie des conversation du comparateur (PEReN)
 
-
-## Quelles évolutions récentes et à venir sur data.gouv (Dinum) ?
-
-[_Cf._ présentation en ligne](https://www.figma.com/deck/bGTGzYw9ZDrLGzbOzJbwJp/D%C3%89MO-INSEE-1-DECEMBRE?node-id=4-3555&viewport=-145,-74,0.69&t=wS4mpPXywS1FgL52-1&scaling=min-zoom&content-scaling=fixed&page-id=0:1)
-
-
-## Automatisation des Infos rapides Justice grâce au package R chartegraphique.sser (SSER - SSM Justice)
-
-*Cf.* [Présentation détaillée](https://journees-methodologie-statistique.insee.net/automatisation-de-la-production-des-infos-rapides-justice-a-la-charte-graphique-du-sser-au-format-pdf-a-laide-dun-outil-combinant-rmarkdown-et-pagedown/) du package aux JMS 2025
-
-
-## [Présentation](https://inseefrlab.github.io/codif-ape-prez/slides/jms-ttc-prez/#/title-slide) du package torchTextClassifiers (Insee)
-
-```{=html}
-<iframe class="slide-deck" src="https://inseefrlab.github.io/codif-ape-prez/slides/jms-ttc-prez/#/title-slide" width="100%" height="500px"></iframe>
-```
+<!-- [_Cf._ présentation en ligne](https://www.figma.com/deck/bGTGzYw9ZDrLGzbOzJbwJp/D%C3%89MO-INSEE-1-DECEMBRE?node-id=4-3555&viewport=-145,-74,0.69&t=wS4mpPXywS1FgL52-1&scaling=min-zoom&content-scaling=fixed&page-id=0:1) -->
 
 
 ## Pause - reprise à 16h45 {.center}
 
 ![](pot.png){fig-align="center"}
 
-## Keynote - présentation du portail <https://data.ina.fr/>
+## Le data engineer en conditions réelles : dompter un pipeline de production statistique (Insee) 
 
-*Cf.* <https://data.ina.fr/>
 
 ---
 ## Pot - reprise demain matin au travail {.center}
