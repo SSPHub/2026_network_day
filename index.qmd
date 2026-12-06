@@ -1,0 +1,138 @@
+---
+title: Journée du réseau du SSP Hub
+date: 2025-12-01
+date-format: short
+slide-number: true
+footer: |
+  1^er^ décembre 2025 - Journée du SSPHub
+lang: fr-FR
+format:
+  onyxia-revealjs:
+    smaller: true
+    width: 1400
+    height: 800
+    embed-resources: true
+from: markdown+emoji
+---
+
+## Bienvenue - début à 10h {.center}
+
+![](dej.png){fig-align="center"}
+
+## Agenda {.smaller}
+
+- **9h30-10h**: **Accueil**, café
+- **10h-11h30**: **Retours d’expérience**  ;
+    - Présentation de l'offre LLM du SSP Cloud, (Insee)
+    - Extraire et analyser les compétences numériques dans les offres d’emploi grâce au NLP (Dares & Insee)
+- **11h30-12h15**: **Atelier de partage** sur l'usage de l'IA pour les _data scientists_ et statisticiens
+- **12h15-14h**: **Pause déjeuner**, moment de convivialité
+- **14h-14h45**: Quelles évolutions récentes et à venir sur [data.gouv](https://www.data.gouv.fr/) (Dinum)
+- **14h45-16h15**: **Retours d’expérience** :
+    - Automatisation des [Infos rapides Justice](https://www.justice.gouv.fr/documentation/etudes-et-statistiques?categories%5B%5D=394&items_per_page=10) grâce au package R `chartegraphique.sser` (SSER - SSM Justice)
+    - Présentation du package torchTextClassifiers (Insee)
+- **16h15-16h45**: **Pause**, moment de convivialité
+- **16h45-17h30**: **_Keynote_** présentation du portail <https://data.ina.fr/> (INA)
+- **17h30-19h30**: **Pot**, moment de convivialité
+
+## Présentation de l'offre LLM du SSP Cloud (Insee)
+
+<iframe src="https://minio.lab.sspcloud.fr/ssphub/diffusion/website/2025-12-network/1_SSPCloud_LLM.pdf" width="100%" height="700px"></iframe>
+
+
+## Extraire et analyser les compétences numériques dans les offres d'emploi (DARES, Insee)
+
+
+<iframe src="https://minio.lab.sspcloud.fr/ssphub/diffusion/website/2025-12-network/2_JOCAS_DARES.pdf" width="100%" height="500px"></iframe>
+
+
+## Atelier de partage: l'IA générative pour les data scientists
+
+**Introduction**
+
+- Quel est l'impact de l'intelligence artificielle générative? Est-ce une technologie destructrice d'emploi?
+
+- Les débuts de réponse à ces questions sont pour le moins contrastés.
+    - Est-ce le bon moment de se poser ces questions, étant donné que la technologie évolue si vite ?
+    - L'arrivée de l'IA aurait ralenti la croissance de l'emploi aux Etats-Unis ([Canaries in the Coal Mine? Six Facts about the Recent Employment Effects of AI](https://digitaleconomy.stanford.edu/publications/canaries-in-the-coal-mine/))
+    - L'impact serait différencié selon le niveau d'expertise : de très utile pour des sujets où l'on débute à peu de plus value sur les sujets d'expertise poussée.
+    - Pour les développeurs, l'impact sur la productivité serait [non significatif](https://mikelovesrobots.substack.com/p/wheres-the-shovelware-why-ai-coding) voire [négatif](https://arxiv.org/abs/2507.09089)
+
+**A l'Insee, utilisation de l'IA générative[^1] pour:**
+
+- traduction de code (SAS vers R notamment)
+- aide au code
+- assistant pour rédaction, génération résumé, mail, images
+
+[^1]: source: rapport de l'IG n°2025_15122_DG75-B001 sur l'IA
+
+
+## Cadre de l'atelier {.smaller}
+
+- **Objectif** : discuter, entre utilisateurs de l'IA, de son apport dans ce qu'on a vécu dans nos métiers respectifs, que ce soit lié au code ou plus général
+
+::: {.columns}
+
+::: {.column}
+
+- Concernant les **cas d'usage** :
+    - Pour quels cas d'usage est-ce que j'utilise l'IA ?
+    - Pour quels languages informatiques (yaml, Quarto, R, Python) ?
+    - Est-ce pour des choses que je maîtrise et que je n'ai pas envie de taper, ou pour des choses nouvelles ?
+
+- Concernant les **outils** :
+    - Quels sont les modèles d'IA utilisés (ChatGPT, Mistral, Claude, Copilot) ? Un arbitrage suivant le type de tâches demandées ?
+    - Quels agents sont utiles dans mon travail ? Pour quelles tâches ?
+    - Comment utiliser l'IA : par le _vibe coding_ ? Avec des agents, ou _via_ un chat ?
+:::
+
+::: {.column}
+
+
+- Sur la **qualité de la production** :
+    - Est-ce que j'expertise ensuite la réponse apportée d'un point de vue technique ? Comment ?
+    - en tant que manager, est ce que je perçois un impact sur le temps de production ou sur le temps de relecture ? Quel impact global de l'IA ?
+
+- des conseils particuliers à partager ?
+
+- **Comment ?**
+    - par petit groupe de 5/6, des échanges de 25 minutes.
+    - 12h : restitution de 2 minutes par groupe
+:::
+
+:::
+
+
+## Déjeuner - reprise à 14h {.center}
+![](dej.png){fig-align="center"}
+
+
+## Quelles évolutions récentes et à venir sur data.gouv (Dinum) ?
+
+[_Cf._ présentation en ligne](https://www.figma.com/deck/bGTGzYw9ZDrLGzbOzJbwJp/D%C3%89MO-INSEE-1-DECEMBRE?node-id=4-3555&viewport=-145,-74,0.69&t=wS4mpPXywS1FgL52-1&scaling=min-zoom&content-scaling=fixed&page-id=0:1)
+
+
+## Automatisation des Infos rapides Justice grâce au package R chartegraphique.sser (SSER - SSM Justice)
+
+*Cf.* [Présentation détaillée](https://journees-methodologie-statistique.insee.net/automatisation-de-la-production-des-infos-rapides-justice-a-la-charte-graphique-du-sser-au-format-pdf-a-laide-dun-outil-combinant-rmarkdown-et-pagedown/) du package aux JMS 2025
+
+
+## [Présentation](https://inseefrlab.github.io/codif-ape-prez/slides/jms-ttc-prez/#/title-slide) du package torchTextClassifiers (Insee)
+
+```{=html}
+<iframe class="slide-deck" src="https://inseefrlab.github.io/codif-ape-prez/slides/jms-ttc-prez/#/title-slide" width="100%" height="500px"></iframe>
+```
+
+
+## Pause - reprise à 16h45 {.center}
+
+![](pot.png){fig-align="center"}
+
+## Keynote - présentation du portail <https://data.ina.fr/>
+
+*Cf.* <https://data.ina.fr/>
+
+---
+## Pot - reprise demain matin au travail {.center}
+
+![](pot.png){fig-align="center"}
