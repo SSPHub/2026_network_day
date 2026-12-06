@@ -56,7 +56,7 @@ from: markdown+emoji
 ## L'IA, un bon correcteur de dictée ? (Insee et Depp)
 
 
-## Déjeuner - reprise à 14h30 {.center}
+## Déjeuner - reprise à 14h {.center}
 ![](dej.png){fig-align="center"}
 
 
