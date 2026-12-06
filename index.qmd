@@ -65,6 +65,9 @@ from: markdown+emoji
 ## Atelier de partage: le *vibecoding* - échange {.smaller}
 
 *Les questions sont indicatives : choisissez celles qui font débat dans votre groupe.*
+-  échanges de 30 minutes (14h35 - 15h05)
+- 15h05 : restitution de 3 minutes par groupe : un constat, un conseil pratique à mener et un écueil à éviter
+
 
 ::: {.columns}
 
@@ -94,9 +97,6 @@ from: markdown+emoji
     - Quelle montée en compétences pour des juniors ?
     - Quels échanges avec les développeurs, entre la production et le test ?
 
-- **Comment ?**
-    - 1 groupe par thème (vous pouvez aussi en aborder d'autres): échanges de 30 minutes (14h35 - 15h05)
-    - 15h05 : restitution de 3 minutes par groupe : un constat, un conseil pratique à mener et un écueil à éviter
 :::
 
 :::
