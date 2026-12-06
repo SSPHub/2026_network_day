@@ -48,6 +48,11 @@ from: markdown+emoji
 
 <!-- <iframe src="https://minio.lab.sspcloud.fr/ssphub/diffusion/website/2025-12-network/2_JOCAS_DARES.pdf" width="100%" height="500px"></iframe> -->
 
+
+## Pause - reprise à 11h45 {.center}
+
+![](pot.png){fig-align="center"}
+
 ## L'IA, un bon correcteur de dictée ? (Insee et Depp)
 
 
