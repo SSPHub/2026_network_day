@@ -37,6 +37,36 @@ from: markdown+emoji
 - **16h45 - 17h30 : Retour d'expérience** : Le data engineer en conditions réelles : dompter un pipeline de production statistique - Insee (DERA)
 - **17h30-19h30**: **Pot**, moment de convivialité
 
+## Le SSPHub en 2026 {.smaller}
+
+::: {.columns}
+
+::: {.column width="50%"}
+
+**Des rendez-vous** ([ssphub.fr/event](https://ssphub.fr/event/))
+
+- **13 janvier** : *Cartographia*, F. Bahoken et N. Lambert
+- **18 mars** : analyse textuelle d'accords d'entreprise (DARES)
+- **14 avril** : commentaires de graphiques générés par LLM (SSM Agriculture)
+- **16-17 juin** : journées data science & open-source
+- **7 décembre** : 4e journée du réseau, aujourd'hui
+
+**Aussi en 2026** : un site refait à neuf (ssphub.fr, partiellement bilingue) avec une trentaine de fiches « Projets innovants », 6 infolettres, des billets de blog
+:::
+
+::: {.column width="50%"}
+
+**Journées open-source (juin)**
+
+- une vingtaine de participants de plusieurs administrations
+- 4 projets : Active Tigger, SNDSTools, CanaR, UtilitR
+- **86 contributions** : 48 pull requests, 30 issues, 8 relectures
+- dont l'ajout d'**opencode** aux images Onyxia, que l'on reverra cet après-midi
+:::
+
+:::
+
+
 ## Générer de la donnée synthétique textuelle pour la codification automatique (Insee)
 
 <!-- 
