@@ -15,7 +15,7 @@ format:
 from: markdown+emoji
 ---
 
-## Bienvenue - début à 10h {.center}
+## Bienvenue - début à 9h45 {.center}
 
 ![](dej.png){fig-align="center"}
 
