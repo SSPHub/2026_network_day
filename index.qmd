@@ -97,6 +97,11 @@ from: markdown+emoji
 
 ## Atelier de partage: le *vibecoding* - benchmark sur les tools et opencode sur SSPCloud (Insee)
 
+```{=html}
+<iframe class="slide-deck" src="https://inseefrlab.github.io/opencode-onyxia/#/title-slide" width="100%" height="500px"></iframe>
+```
+
+
 ## Atelier de partage: le *vibecoding* - échange {.smaller}
 
 *Les questions sont indicatives : choisissez celles qui font débat dans votre groupe ou d'autres que vous amenez.*
