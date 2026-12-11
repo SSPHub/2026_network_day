@@ -135,7 +135,7 @@ from: markdown+emoji
 
 ##  COMPARIA : une cartographie des conversation du comparateur (PEReN)
 
-<!-- [_Cf._ présentation en ligne](https://www.figma.com/deck/bGTGzYw9ZDrLGzbOzJbwJp/D%C3%89MO-INSEE-1-DECEMBRE?node-id=4-3555&viewport=-145,-74,0.69&t=wS4mpPXywS1FgL52-1&scaling=min-zoom&content-scaling=fixed&page-id=0:1) -->
+<iframe src="https://minio.lab.sspcloud.fr/ssphub/diffusion/website/2026-12-network/202612_SSPHub_5_comparia_peren.pdf" width="100%" height="500px"></iframe>
 
 
 ## Pause - reprise à 16h45 {.center}
